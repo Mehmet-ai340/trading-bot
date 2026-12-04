@@ -65,3 +65,4 @@ time,strategy,symbol,action,qty_or_notional,price,reason,realized_pnl
 2026-11-18 19:15:43.230541+00:00,B_pullback,MSFT,SELL,all,508.4,trailing stop (maliyet $0.62),-54.16
 2026-12-02 17:50:34.998160+00:00,C_momentum,AMZN,BUY,625.0,262.2718,momentum +6.9%,0.00
 2026-12-02 17:50:35.137693+00:00,F_intraday,IWM,BUY,625.0,277.21,8 mum zirve kirilimi,0.00
+2026-12-04 18:39:06.975696+00:00,F_intraday,IWM,SELL,all,276.5,15dk SMA20 alti (maliyet $0.62),-2.45

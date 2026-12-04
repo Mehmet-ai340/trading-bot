@@ -41,35 +41,30 @@
       "costs": 0.0
     },
     "F_intraday": {
-      "realized": -21.303623,
-      "count": 11,
+      "realized": -23.754563,
+      "count": 12,
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "peak_equity": 5003.863687,
-      "costs": 6.875
+      "costs": 7.5
     }
   },
   "_lastdec_BTCUSD": "2026-12-04",
   "_lastdec_ETHUSD": "2026-12-04",
-  "_lastdec_SPY": "2026-12-03",
-  "_lastdec_QQQ": "2026-12-03",
-  "_lastdec_AAPL": "2026-12-03",
-  "_lastdec_MSFT": "2026-12-03",
-  "_lastdec_NVDA": "2026-12-03",
-  "_lastdec_AMZN": "2026-12-03",
-  "_lastdec_GOOGL": "2026-12-03",
-  "_lastdec_GLD": "2026-12-03",
-  "_lastdec_SLV": "2026-12-03",
-  "_intraday_done_IWM": "2026-10-14",
+  "_lastdec_SPY": "2026-12-04",
+  "_lastdec_QQQ": "2026-12-04",
+  "_lastdec_AAPL": "2026-12-04",
+  "_lastdec_MSFT": "2026-12-04",
+  "_lastdec_NVDA": "2026-12-04",
+  "_lastdec_AMZN": "2026-12-04",
+  "_lastdec_GOOGL": "2026-12-04",
+  "_lastdec_GLD": "2026-12-04",
+  "_lastdec_SLV": "2026-12-04",
+  "_intraday_done_IWM": "2026-12-04",
   "_intraday_done_DIA": "2026-11-13",
   "AMZN": {
     "stop": 241.290056,
     "peak": 262.2718,
-    "notional": 625.0
-  },
-  "IWM": {
-    "stop": 273.05185,
-    "peak": 277.21,
     "notional": 625.0
   }
 }
