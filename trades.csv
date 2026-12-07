@@ -66,3 +66,4 @@ time,strategy,symbol,action,qty_or_notional,price,reason,realized_pnl
 2026-12-02 17:50:34.998160+00:00,C_momentum,AMZN,BUY,625.0,262.2718,momentum +6.9%,0.00
 2026-12-02 17:50:35.137693+00:00,F_intraday,IWM,BUY,625.0,277.21,8 mum zirve kirilimi,0.00
 2026-12-04 18:39:06.975696+00:00,F_intraday,IWM,SELL,all,276.5,15dk SMA20 alti (maliyet $0.62),-2.45
+2026-12-07 15:27:11.442735+00:00,C_momentum,AMZN,SELL,all,256.64,trend kirildi (SMA50) (maliyet $0.62),-14.11
