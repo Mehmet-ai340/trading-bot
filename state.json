@@ -63,8 +63,8 @@
   "_intraday_done_IWM": "2026-12-04",
   "_intraday_done_DIA": "2026-11-13",
   "DIA": {
-    "stop": 479.11385,
-    "peak": 486.41,
+    "stop": 481.985125,
+    "peak": 489.325,
     "notional": 625.0
   }
 }
