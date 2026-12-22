@@ -9,12 +9,12 @@
       "costs": 1.25
     },
     "B_pullback": {
-      "realized": -71.785049,
-      "count": 2,
-      "wins": 0,
+      "realized": -68.345861,
+      "count": 4,
+      "wins": 2,
       "losses": 2,
       "peak_equity": 5001.318045,
-      "costs": 0.625
+      "costs": 1.875
     },
     "C_momentum": {
       "realized": -121.37576600000001,
@@ -41,40 +41,30 @@
       "costs": 0.0
     },
     "F_intraday": {
-      "realized": -10.953289000000002,
-      "count": 13,
+      "realized": -12.375440000000001,
+      "count": 14,
       "wins": 5,
-      "losses": 8,
+      "losses": 9,
       "peak_equity": 5004.172793,
-      "costs": 8.125
+      "costs": 8.75
     }
   },
   "_lastdec_BTCUSD": "2026-12-22",
   "_lastdec_ETHUSD": "2026-12-22",
-  "_lastdec_SPY": "2026-12-21",
-  "_lastdec_QQQ": "2026-12-21",
-  "_lastdec_AAPL": "2026-12-21",
-  "_lastdec_MSFT": "2026-12-21",
-  "_lastdec_NVDA": "2026-12-21",
-  "_lastdec_AMZN": "2026-12-21",
-  "_lastdec_GOOGL": "2026-12-21",
-  "_lastdec_GLD": "2026-12-21",
-  "_lastdec_SLV": "2026-12-21",
-  "_intraday_done_IWM": "2026-12-04",
+  "_lastdec_SPY": "2026-12-22",
+  "_lastdec_QQQ": "2026-12-22",
+  "_lastdec_AAPL": "2026-12-22",
+  "_lastdec_MSFT": "2026-12-22",
+  "_lastdec_NVDA": "2026-12-22",
+  "_lastdec_AMZN": "2026-12-22",
+  "_lastdec_GOOGL": "2026-12-22",
+  "_lastdec_GLD": "2026-12-22",
+  "_lastdec_SLV": "2026-12-22",
+  "_intraday_done_IWM": "2026-12-22",
   "_intraday_done_DIA": "2026-12-21",
-  "IWM": {
-    "stop": 263.216625,
-    "peak": 267.225,
-    "notional": 625.0
-  },
-  "AAPL": {
-    "stop": 313.6832,
-    "peak": 340.96,
-    "notional": 625.0
-  },
-  "MSFT": {
-    "stop": 422.9332,
-    "peak": 459.71,
+  "AMZN": {
+    "stop": 250.15720000000005,
+    "peak": 271.91,
     "notional": 625.0
   }
 }
