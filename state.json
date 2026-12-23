@@ -63,8 +63,8 @@
   "_intraday_done_IWM": "2026-12-22",
   "_intraday_done_DIA": "2026-12-21",
   "AMZN": {
-    "stop": 250.39640000000003,
-    "peak": 272.17,
+    "stop": 250.7736,
+    "peak": 272.58,
     "notional": 625.0
   }
 }
