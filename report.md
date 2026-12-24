@@ -1,6 +1,6 @@
 # 🏆 Ajan Turnuvası — Karne
 
-Son güncelleme: 2026-12-24 14:41 UTC · Başlangıç: $5000/ajan · PAPER (demo)
+Son güncelleme: 2026-12-24 20:15 UTC · Başlangıç: $5000/ajan · PAPER (demo)
 
 | # | Ajan | Toplam P&L | Getiri % | İşlem | Kazanma % | Gerçekleşen | Açık P&L | Maliyet | Max Düşüş |
 |---|------|-----------|---------|-------|-----------|-------------|----------|---------|-----------|
@@ -9,7 +9,7 @@ Son güncelleme: 2026-12-24 14:41 UTC · Başlangıç: $5000/ajan · PAPER (demo
 | 🥉 | F_intraday | $-12.38 | -0.2% | 14 | 36% | $-12.38 | $+0.00 | $8.75 | $16.55 |
 | 4 | A_trend | $-27.31 | -0.5% | 2 | 0% | $-27.31 | $+0.00 | $1.25 | $47.76 |
 | 5 | B_pullback | $-68.35 | -1.4% | 4 | 50% | $-68.35 | $+0.00 | $1.88 | $69.66 |
-| 6 | C_momentum | $-115.54 | -2.3% | 14 | 21% | $-121.38 | $+5.84 | $3.75 | $130.24 |
+| 6 | C_momentum | $-116.86 | -2.3% | 14 | 21% | $-121.38 | $+4.51 | $3.75 | $131.57 |
 
 > Kazanan = en çok kazanan değil; **iyi getiri + düşük düşüş + tutarlılık.** Yeterli işlem birikene kadar (20-30+) sonuçlar erken sayılır.
 
