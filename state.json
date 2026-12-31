@@ -1,12 +1,12 @@
 {
   "_stats": {
     "A_trend": {
-      "realized": -27.308368,
-      "count": 2,
+      "realized": -41.026177000000004,
+      "count": 3,
       "wins": 0,
-      "losses": 2,
+      "losses": 3,
       "peak_equity": 5020.454964,
-      "costs": 1.25
+      "costs": 1.875
     },
     "B_pullback": {
       "realized": -68.345861,
@@ -51,25 +51,20 @@
   },
   "_lastdec_BTCUSD": "2026-12-31",
   "_lastdec_ETHUSD": "2026-12-31",
-  "_lastdec_SPY": "2026-12-30",
-  "_lastdec_QQQ": "2026-12-30",
-  "_lastdec_AAPL": "2026-12-30",
-  "_lastdec_MSFT": "2026-12-30",
-  "_lastdec_NVDA": "2026-12-30",
-  "_lastdec_AMZN": "2026-12-30",
-  "_lastdec_GOOGL": "2026-12-30",
-  "_lastdec_GLD": "2026-12-30",
-  "_lastdec_SLV": "2026-12-30",
+  "_lastdec_SPY": "2026-12-31",
+  "_lastdec_QQQ": "2026-12-31",
+  "_lastdec_AAPL": "2026-12-31",
+  "_lastdec_MSFT": "2026-12-31",
+  "_lastdec_NVDA": "2026-12-31",
+  "_lastdec_AMZN": "2026-12-31",
+  "_lastdec_GOOGL": "2026-12-31",
+  "_lastdec_GLD": "2026-12-31",
+  "_lastdec_SLV": "2026-12-31",
   "_intraday_done_IWM": "2026-12-22",
   "_intraday_done_DIA": "2026-12-21",
   "AMZN": {
     "stop": 252.3606,
     "peak": 274.305,
-    "notional": 625.0
-  },
-  "SPY": {
-    "stop": 679.696,
-    "peak": 738.8,
     "notional": 625.0
   }
 }
